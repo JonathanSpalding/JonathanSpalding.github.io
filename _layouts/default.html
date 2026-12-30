@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}</head>
+<body>
+{% include nav.html %}{% if page.hero %}{{ content }}{% else %}<main class="wrap">
+{{ content }}</main>
+{% endif %}{% include footer.html %}{% assign v = site.time | date: '%s' %}{% if page.js %}<script src="/assets/js/{{ page.js }}.js?v={{ v }}"></script>
+{% endif %}<script src="/assets/js/egg.js?v={{ v }}"></script>
+</body>
+</html>

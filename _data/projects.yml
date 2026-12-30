@@ -1,0 +1,31 @@
+# One entry per card, in page order. "link" and "wide" (two columns) are optional.
+- name: CS 2420
+  about: Data structures and algorithms coursework.
+  tags: [C++]
+  link: https://github.com/JonathanSpalding/CS2420
+  wide: true
+
+- name: CS 1410
+  about: Projects from CS 1410.
+  tags: [C++]
+  link: https://github.com/JonathanSpalding/CS-1410
+
+- name: Python experiments
+  about: A sandbox for trying things in Python.
+  tags: [Python]
+  link: https://github.com/JonathanSpalding/python_test
+
+- name: Jekyll site
+  about: A website built with Jekyll.
+  tags: [HTML]
+  link: https://github.com/JonathanSpalding/JekyllSite
+  wide: true
+
+- name: This website
+  about: Hand-built, with a live star map, on GitHub Pages with a custom domain.
+  tags: [Jekyll, HTML, CSS, JavaScript]
+  wide: true
+
+- name: Home lab
+  about: A segmented network, a self-hosted server and a PC I built myself.
+  tags: [Networking, Self-hosting]

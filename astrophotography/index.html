@@ -1,0 +1,16 @@
+---
+layout: page
+title: Astrophotography
+description: Nebulae, galaxies and the Sun, photographed by Jon Spalding.
+css: photos
+js: photos
+---
+<p class="lead">Nebulae, galaxies and the Sun, taken with a Vaonis Vespera Pro smart telescope. Times are total exposure. Choose a photo to see it larger.</p>
+<ul class="photos">
+{% for p in site.data.photos %}  <li><a href="/assets/photos/{{ p.file }}.jpg"><img src="/assets/photos/{{ p.file }}-small.jpg" alt="{{ p.name | escape }}"{% if forloop.index > 6 %} loading="lazy"{% endif %}></a>
+    <div class="caption"><h2>{{ p.name }}</h2><p class="note">{{ p.catalog }}{% if p.catalog and p.exposure %}, {% endif %}{{ p.exposure }}</p><p>{{ p.about }}</p></div></li>
+{% endfor %}</ul>
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="large" alt="">
+  <div class="bar"><div id="details" aria-live="polite"></div><div class="row"><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div></div>
+</dialog>

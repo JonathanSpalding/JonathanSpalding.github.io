@@ -1,143 +1,15 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jon Spalding</title>
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--sky:#04141a;--panel:#0a2530;--edge:#175064;--link:#5ef2c2;--star:#b69cff;--g1:#0f8f6a;--g2:#5b3fb0;--text:#ecedf5;--muted:color-mix(in srgb,var(--text) 68%,var(--sky))}
-a.card{display:block;color:var(--text)}
-.card em{display:block;margin-top:.5rem;font-style:normal;font-size:.95rem;color:var(--link)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4rem}
-body{margin:0;background:var(--sky);color:var(--text);font:1.05rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
-h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.1;margin:0}
-a{color:var(--link);text-decoration:none}
-a:focus-visible{outline:2px solid var(--star);outline-offset:3px}
-.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
-nav{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--sky) 80%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--edge)}
-nav .wrap{display:flex;gap:1.5rem;height:3.5rem;align-items:center;justify-content:flex-end;font-size:.95rem}
-header{position:relative;display:flex;align-items:center;min-height:calc(100vh - 3.5rem);min-height:calc(100svh - 3.5rem);overflow:hidden;background:radial-gradient(ellipse at 78% 28%,color-mix(in srgb,var(--g1) 40%,transparent),transparent 55%),radial-gradient(ellipse at 12% 85%,color-mix(in srgb,var(--g2) 33%,transparent),transparent 55%)}
-canvas{position:absolute;inset:0;width:100%;height:100%}
-header .wrap{position:relative;width:100%}
-h1{font-size:clamp(3.6rem,13vw,9rem);background:linear-gradient(95deg,#fff 20%,var(--link) 60%,var(--star));-webkit-background-clip:text;background-clip:text;color:transparent}
-header p{font-size:clamp(1.15rem,2.5vw,1.5rem);color:var(--muted);max-width:34rem}
-.btn{display:inline-block;padding:.75rem 1.4rem;border:1px solid var(--link);border-radius:.4rem;margin:.5rem .75rem 0 0;font-weight:500}
-.btn.main{background:var(--link);color:var(--sky);box-shadow:0 0 30px color-mix(in srgb,var(--link) 40%,transparent)}
-section{padding-top:6rem}
-h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1.5rem}
-.about{font-size:1.35rem;max-width:46rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.card{padding:1.75rem;border:1px solid var(--edge);border-radius:.8rem;background:radial-gradient(280px at var(--x,-400px) var(--y,-400px),color-mix(in srgb,var(--link) 17%,transparent),transparent),var(--panel);transition:border-color .2s}
-.card:hover{border-color:var(--link)}
-.wide{grid-column:span 2}
-h3{font-size:1.35rem}
-.card p,.jobs p{color:var(--muted);margin:.5rem 0 1rem}
-.card span{display:inline-block;font-size:.82rem;padding:.15rem .65rem;margin:0 .35rem .35rem 0;border-radius:2rem;background:color-mix(in srgb,var(--link) 10%,transparent);color:var(--link)}
-.jobs{list-style:none;margin:0;padding:0 0 0 2rem;border-left:2px solid var(--edge)}
-.jobs li{position:relative;padding-bottom:2rem}
-.jobs li::before{content:"";position:absolute;left:calc(-2rem - 7px);top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--star);box-shadow:0 0 14px 3px color-mix(in srgb,var(--star) 60%,transparent)}
-.jobs time{color:var(--star);font-size:.95rem}
-footer{margin-top:5rem;padding:4rem 0;border-top:1px solid var(--edge);text-align:center}
-.small{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;margin:3rem 1.25rem 0;font-size:.875rem}
-.small a{color:var(--muted)}
-.small a:hover{color:var(--link)}
-.copy{margin:1rem 0 0;font-size:.875rem;color:var(--muted)}
-.dog{position:fixed;z-index:3;left:0;bottom:0;width:9rem;pointer-events:none;animation:stroll 6s ease-in-out 4 alternate both}
-.dog img{display:block;width:100%;transform-origin:bottom;animation:hop .5s ease-in-out infinite alternate}
-@keyframes stroll{to{transform:translateX(calc(100vw - 9rem))}}
-@keyframes hop{from{transform:rotate(-6deg)}50%{transform:translateY(-1.5rem)}to{transform:rotate(6deg)}}
-@media(max-width:44rem){.grid{grid-template-columns:1fr}.wide{grid-column:auto}nav .wrap{justify-content:center}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dog,.dog img{animation:none}.dog{left:calc(50% - 4.5rem)}}
-</style>
-<link href="/themes.css" rel="stylesheet">
-<script src="/theme.js"></script>
-</head>
-<body>
-<nav><div class="wrap"><a href="#about">About me</a><a href="#projects">Tech projects</a><a href="#resume">Resume</a></div></nav>
+---
+layout: default
+description: Jon Spalding builds networks, runs his own servers, and likes dark skies.
+hero: true
+css: home
+js: home
+---
 <header>
   <canvas id="sky" aria-hidden="true"></canvas>
   <div class="wrap">
     <h1>Jon Spalding</h1>
     <p>I build networks, run my own servers, and like dark skies.</p>
-    <a class="btn main" href="#projects">See my projects</a><a class="btn" href="#resume">Read my resume</a>
+    <a class="btn main" href="/projects/">See my projects</a><a class="btn" href="/resume/">Read my resume</a>
   </div>
 </header>
-<main class="wrap">
-  <section id="about">
-    <h2>About me</h2>
-    <p class="about">I’m Jon, based in Utah. I like figuring out how things work, then running them myself. Away from the keyboard you’ll find me playing disc golf, hiking, shooting astrophotography, reading, or listening to the Ramones.</p>
-  </section>
-  <section id="projects">
-    <h2>Tech projects</h2>
-    <div class="grid">
-      <a class="card wide" href="https://github.com/JonathanSpalding/CS2420"><h3>CS 2420</h3><p>Data structures and algorithms coursework.</p><span>C++</span><em>View on GitHub</em></a>
-      <a class="card" href="https://github.com/JonathanSpalding/CS-1410"><h3>CS 1410</h3><p>Projects from CS 1410.</p><span>C++</span><em>View on GitHub</em></a>
-      <a class="card" href="https://github.com/JonathanSpalding/python_test"><h3>Python experiments</h3><p>A sandbox for trying things in Python.</p><span>Python</span><em>View on GitHub</em></a>
-      <a class="card wide" href="https://github.com/JonathanSpalding/JekyllSite"><h3>Jekyll site</h3><p>A website built with Jekyll.</p><span>HTML</span><em>View on GitHub</em></a>
-      <article class="card wide"><h3>This website</h3><p>Hand-built, with a live star map, on GitHub Pages with a custom domain.</p><span>HTML</span><span>CSS</span><span>JavaScript</span></article>
-      <article class="card"><h3>Home lab</h3><p>A segmented network, a self-hosted server and a PC I built myself.</p><span>Networking</span><span>Self-hosting</span></article>
-    </div>
-  </section>
-  <section id="resume">
-    <h2>Resume</h2>
-    <ul class="jobs">
-      <li><time>2025 to now</time><h3>Technical Revenue Enablement Program Manager, GoTo</h3></li>
-      <li><time>2014 to 2025</time><h3>Support, training and solutions roles, GoTo</h3><p>Senior T2 Technical Support, Customer Support Trainer and Solutions Consultant.</p></li>
-      <li><h3>Computer Science coursework, Utah Valley University</h3></li>
-    </ul>
-  </section>
-</main>
-<footer><a class="btn" href="https://github.com/JonathanSpalding">See my code on GitHub</a>
-  <p class="small"><a href="/terms/">Conditions of Use</a><a href="/privacy/">Privacy Policy</a><a href="/plex/">Plex requests</a><a href="/goto/">GoTo API tester</a><a href="mailto:hello@jonspalding.com">Contact</a></p>
-  <p class="copy">© 2026 Jon Spalding</p>
-</footer>
-<script>
-const c=document.getElementById('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches,away={x:-999,y:-999};
-let w,h,stars,m=away;
-function size(){
-  const r=devicePixelRatio||1;w=c.clientWidth;h=c.clientHeight;c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);
-  stars=Array.from({length:Math.floor(Math.min(140,w*h/7500))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.6+.5}));
-}
-function link(a,b,max,color){
-  const d=Math.hypot(a.x-b.x,a.y-b.y);
-  if(d<max){x.strokeStyle=color;x.globalAlpha=(1-d/max)*.6;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();x.globalAlpha=1}
-}
-function draw(){
-  x.clearRect(0,0,w,h);x.fillStyle='#fff';
-  stars.forEach((s,i)=>{
-    if(!still){s.x=(s.x+s.vx+w)%w;s.y=(s.y+s.vy+h)%h}
-    x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill();
-    for(let j=i+1;j<stars.length;j++)link(s,stars[j],110,col.link);
-    link(s,m,190,col.star);
-  });
-  if(!still)requestAnimationFrame(draw);
-}
-const hero=c.parentElement;
-hero.onpointermove=e=>{const b=c.getBoundingClientRect();m={x:e.clientX-b.left,y:e.clientY-b.top}};
-hero.onpointerleave=()=>m=away;
-addEventListener('resize',()=>{if(c.clientWidth!==w){size();if(still)draw()}});
-document.querySelectorAll('.card').forEach(el=>el.onpointermove=e=>{const b=el.getBoundingClientRect();el.style.setProperty('--x',e.clientX-b.left+'px');el.style.setProperty('--y',e.clientY-b.top+'px')});
-const col={},root=document.documentElement;
-function paint(){const s=getComputedStyle(root);col.link=s.getPropertyValue('--link').trim();col.star=s.getPropertyValue('--star').trim()}
-paint();size();draw();
-addEventListener('themechange',()=>{paint();if(still)draw()});
-// Shh: up up down down left right left right B A
-const code='ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft ArrowRight b a';
-let keys=[];
-addEventListener('keydown',e=>{
-  if(e.repeat||!e.key)return;
-  keys=[...keys,e.key.length===1?e.key.toLowerCase():e.key].slice(-10);
-  if(keys.join(' ')!==code||document.querySelector('.dog'))return;
-  const dog=document.createElement('div'),img=new Image();
-  dog.className='dog';img.src='/rottweiler.svg?v=2';img.alt='A dancing Rottweiler';
-  dog.append(img);document.body.append(dog);
-  setTimeout(()=>dog.remove(),24000);
-});
-</script>
-</body>
-</html>

@@ -1,0 +1,116 @@
+# Photos on the astrophotography page, in page order.
+# To add one, run: bin/add-photo "path/to/photo.jpg" short-name
+# "catalog" and "exposure" are optional.
+
+- file: orion-nebula
+  name: Orion Nebula
+  catalog: M42
+  about: A huge star-forming cloud in Orion, bright enough to see without a telescope.
+  exposure: 4 hr 29 min
+
+- file: eagle-nebula
+  name: Eagle Nebula
+  catalog: M16
+  about: Home of the Pillars of Creation, the dark columns near the center.
+  exposure: 46 min
+
+- file: horsehead-flame
+  name: Horsehead and Flame Nebulae
+  catalog: IC 434 and NGC 2024
+  about: A dark horse’s head against glowing gas, beside the bright star Alnitak in Orion’s Belt.
+  exposure: 6 hr 16 min
+
+- file: helix-nebula
+  name: Helix Nebula
+  catalog: NGC 7293
+  about: The outer layers of a dying star, in Aquarius.
+  exposure: 3 hr 28 min
+
+- file: trifid-nebula
+  name: Trifid Nebula
+  catalog: M20
+  about: Dark dust lanes split this cloud in Sagittarius. The star cluster M21 is at upper left.
+  exposure: 1 hr 53 min
+
+- file: rosette-nebula
+  name: Rosette Nebula
+  catalog: NGC 2237
+  about: A ring of gas around a young star cluster, in Monoceros.
+  exposure: 4 hr
+
+- file: omega-nebula
+  name: Omega Nebula
+  catalog: M17
+  about: A star-forming cloud in Sagittarius, also called the Swan.
+  exposure: 36 min
+
+- file: sculptor-galaxy
+  name: Sculptor Galaxy
+  catalog: NGC 253
+  about: A dusty spiral galaxy seen nearly edge-on.
+  exposure: 4 hr
+
+- file: dumbbell-nebula
+  name: Dumbbell Nebula
+  catalog: M27
+  about: A dying star’s glowing shell of gas, in Vulpecula.
+  exposure: 1 hr 11 min
+
+- file: thors-helmet
+  name: Thor’s Helmet
+  catalog: NGC 2359
+  about: A bubble blown by the wind from a very hot star, in Canis Major.
+  exposure: 3 hr 54 min
+
+- file: sombrero-galaxy
+  name: Sombrero Galaxy
+  catalog: M104
+  about: A bright core crossed by a thin, dark band of dust, in Virgo.
+  exposure: 4 hr 2 min
+
+- file: crescent-nebula
+  name: Crescent Nebula
+  catalog: NGC 6888
+  about: A shell of gas thrown off by a massive star, in Cygnus.
+  exposure: 44 min
+
+- file: m78
+  name: M78
+  catalog: Orion
+  about: A cloud of dust in Orion that reflects the light of young stars.
+  exposure: 5 hr 20 min
+
+- file: m74
+  name: M74
+  catalog: Pisces
+  about: A faint spiral galaxy seen face-on.
+  exposure: 5 hr 11 min
+
+- file: sun
+  name: The Sun
+  catalog: Sunspots
+  about: Several groups of sunspots on the Sun’s surface.
+
+- file: rho-ophiuchi
+  name: Rho Ophiuchi
+  catalog: Ophiuchus
+  about: A close group of bright stars wrapped in faint blue dust.
+  exposure: 4 hr 34 min
+
+- file: orion-nebula-2
+  name: Orion Nebula, second version
+  catalog: M42
+  about: Another take on the same nebula, with softer colors.
+  exposure: 5 hr 12 min
+
+- file: rosette-nebula-2
+  name: Rosette Nebula, second version
+  catalog: NGC 2237
+  about: Another take on the same nebula, with more stars showing.
+  exposure: 8 hr 30 min
+
+- file: ghost-of-jupiter
+  name: Ghost of Jupiter
+  catalog: NGC 3242
+  about: A small, blue-green planetary nebula in Hydra.
+  exposure: 3 hr 6 min

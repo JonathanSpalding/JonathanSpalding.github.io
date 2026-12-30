@@ -1,0 +1,22 @@
+#!/bin/sh
+# Prepares a photo for the astrophotography page (macOS only).
+# Usage: bin/add-photo "path/to/IMG_1234.JPG" eagle-nebula
+# Makes a large and a small copy without the camera's hidden data, then adds an entry to _data/photos.yml.
+set -eu
+[ $# -eq 2 ] || { echo 'Usage: bin/add-photo "path/to/photo.jpg" short-name' >&2; exit 1; }
+case $2 in ''|*[!a-z0-9-]*) echo 'The short name can only use a-z, 0-9 and hyphens.' >&2; exit 1;; esac
+[ -f "$1" ] || { echo "No such file: $1" >&2; exit 1; }
+root=$(cd "$(dirname "$0")/.." && pwd)
+out=$root/assets/photos/$2
+[ ! -e "$out.jpg" ] || { echo "assets/photos/$2.jpg already exists. Choose another name." >&2; exit 1; }
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+make() { # size, quality, destination. Going through BMP drops the hidden data.
+  sips -m "/System/Library/ColorSync/Profiles/sRGB Profile.icc" -Z "$1" -s format bmp "$photo" --out "$tmp/$1.bmp" >/dev/null
+  sips -s format jpeg -s formatOptions "$2" "$tmp/$1.bmp" --out "$3" >/dev/null
+}
+photo=$1
+make 2000 75 "$out.jpg"
+make 800 70 "$out-small.jpg"
+printf '\n- file: %s\n  name: %s\n  about: Describe it here.\n' "$2" "$2" >> "$root/_data/photos.yml"
+echo "Added $2. Now fill in its name and description in _data/photos.yml."

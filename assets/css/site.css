@@ -1,0 +1,77 @@
+/* Shared by every page. The default (Aurora) colours are here; the other themes are in themes.css. */
+:root{color-scheme:dark;--sky:#04141a;--panel:#0a2530;--edge:#175064;--link:#5ef2c2;--star:#b69cff;--g1:#0f8f6a;--g2:#5b3fb0;--bad:#ff9d9d;--text:#ecedf5;--muted:color-mix(in srgb,var(--text) 68%,var(--sky))}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 0,color-mix(in srgb,var(--g1) 25%,transparent),transparent 32rem),radial-gradient(ellipse at 0 40rem,color-mix(in srgb,var(--g2) 22%,transparent),transparent 32rem),var(--sky);color:var(--text);font:1.05rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,7vw,3.5rem)}
+h2{font-size:1.5rem;margin-bottom:1rem}
+a{color:var(--link)}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--sky) 80%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--edge)}
+nav .wrap{display:flex;gap:1.5rem;min-height:3.5rem;align-items:center;font-size:.95rem}
+nav a{text-decoration:none;white-space:nowrap}
+nav a[aria-current]{color:var(--text)}
+nav .links{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;margin-left:auto}
+main{padding-top:3rem!important;padding-bottom:5rem!important}
+.lead{color:var(--muted);max-width:40rem;margin:.75rem 0 2rem}
+.panel{padding:1.5rem;margin-bottom:1.25rem;border:1px solid var(--edge);border-radius:.8rem;background:var(--panel)}
+label{display:block;font-weight:500;margin-bottom:.35rem}
+input:not([type=checkbox]),select,textarea{width:100%;min-width:0;padding:.65rem .8rem;border:1px solid var(--edge);border-radius:.4rem;background:var(--sky);color:var(--text);font:inherit}
+textarea,pre,code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace!important;font-size:.9rem!important}
+input[type=checkbox]{accent-color:var(--link);width:1.1rem;height:1.1rem}
+button{padding:.65rem 1.2rem;border:1px solid var(--link);border-radius:.4rem;background:none;color:var(--link);font:inherit;font-weight:500;cursor:pointer}
+button.main{background:var(--link);color:var(--sky)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:2px solid var(--star);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end}
+.grow{flex:1 1 14rem}
+.note{color:var(--muted);font-size:.95rem}
+.bad{color:var(--bad)}
+pre{margin:0;padding:1rem;overflow:auto;max-height:36rem;border-radius:.4rem;background:var(--sky);white-space:pre-wrap;overflow-wrap:anywhere}
+footer{padding:1.5rem 1.25rem;border-top:1px solid var(--edge);font-size:.875rem;color:var(--muted)}
+footer p{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;margin:.5rem 0}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--link)}
+.prose{max-width:46rem}
+.prose h2{margin:2.25rem 0 .5rem}
+.prose p,.prose ul{margin:.5rem 0}
+.prose li{margin:.35rem 0}
+
+/* Projects */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{display:block;color:var(--text);text-decoration:none;padding:1.75rem;border:1px solid var(--edge);border-radius:.8rem;background:radial-gradient(280px at var(--x,-400px) var(--y,-400px),color-mix(in srgb,var(--link) 17%,transparent),transparent),var(--panel);transition:border-color .2s}
+a.card:hover{border-color:var(--link)}
+.wide{grid-column:span 2}
+.card p,.jobs p{color:var(--muted);margin:.5rem 0 1rem}
+.card span{display:inline-block;font-size:.82rem;padding:.15rem .65rem;margin:0 .35rem .35rem 0;border-radius:2rem;background:color-mix(in srgb,var(--link) 10%,transparent);color:var(--link)}
+.card h2{font-size:1.35rem;margin:0}
+.top{margin-bottom:2rem}
+.card em{display:block;margin-top:.5rem;font-style:normal;font-size:.95rem;color:var(--link)}
+
+/* Resume */
+.jobs{list-style:none;margin:0;padding:0 0 0 2rem;border-left:2px solid var(--edge)}
+.jobs li{position:relative;padding-bottom:2rem}
+.jobs li::before{content:"";position:absolute;left:calc(-2rem - 7px);top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--star);box-shadow:0 0 14px 3px color-mix(in srgb,var(--star) 60%,transparent)}
+.jobs time{color:var(--star);font-size:.95rem}
+.jobs h2{font-size:1.35rem;margin:0}
+
+/* About */
+.about{font-size:1.35rem;max-width:46rem}
+
+/* The secret dog */
+.dog{position:fixed;z-index:3;left:0;bottom:0;width:9rem;pointer-events:none;animation:stroll 6s ease-in-out 4 alternate both}
+.dog img{display:block;width:100%;transform-origin:bottom;animation:hop .5s ease-in-out infinite alternate}
+@keyframes stroll{to{transform:translateX(calc(100vw - 9rem))}}
+@keyframes hop{from{transform:rotate(-6deg)}50%{transform:translateY(-1.5rem)}to{transform:rotate(6deg)}}
+
+@media(max-width:44rem){
+  .grid{grid-template-columns:1fr}
+  .wide{grid-column:auto}
+}
+@media(max-width:52rem){
+  nav .wrap{flex-wrap:wrap;gap:.4rem 1rem;padding-top:.6rem;padding-bottom:.6rem}
+  nav .theme{margin-left:auto}
+  nav .links{order:1;flex-basis:100%;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.dog,.dog img{animation:none}.dog{left:calc(50% - 4.5rem)}}

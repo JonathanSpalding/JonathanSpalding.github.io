@@ -1,0 +1,5 @@
+# Links in the top bar.
+- { name: About me, url: /about/ }
+- { name: Tech projects, url: /projects/ }
+- { name: Astrophotography, url: /astrophotography/ }
+- { name: Resume, url: /resume/ }

@@ -1,0 +1,1 @@
+<nav><div class="wrap"><a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title }}</a><div class="links">{% for link in site.data.nav %}<a href="{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.name }}</a>{% endfor %}</div></div></nav>

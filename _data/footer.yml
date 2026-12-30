@@ -1,0 +1,7 @@
+# Links at the bottom of every page.
+- { name: Conditions of Use, url: /terms/ }
+- { name: Privacy Policy, url: /privacy/ }
+- { name: Plex requests, url: /plex/ }
+- { name: GoTo API tester, url: /goto/ }
+- { name: GitHub, url: "https://github.com/JonathanSpalding" }
+- { name: Contact, url: "mailto:hello@jonspalding.com" }

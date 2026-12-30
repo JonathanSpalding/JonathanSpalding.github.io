@@ -1,0 +1,9 @@
+---
+layout: page
+title: Tech projects
+description: Coursework, experiments and home projects by Jon Spalding.
+js: cards
+---
+<div class="grid">
+{% for p in site.data.projects %}{% if p.link %}{% assign tag = 'a' %}{% else %}{% assign tag = 'article' %}{% endif %}  <{{ tag }} class="card{% if p.wide %} wide{% endif %}"{% if p.link %} href="{{ p.link }}"{% endif %}><h2>{{ p.name }}</h2><p>{{ p.about }}</p>{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}{% if p.link %}<em>View on GitHub</em>{% endif %}</{{ tag }}>
+{% endfor %}</div>
