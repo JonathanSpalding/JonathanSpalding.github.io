@@ -37,7 +37,7 @@
       <path d="M87 74Q100 67 113 74Q112 87 100 88Q88 87 87 74Z" fill="#0b0b0e"/>
       <ellipse cx="95" cy="75" rx="4" ry="2" fill="#666674" stroke="none"/>
     </g>
-    <path d="M70 116Q100 134 130 116L131 124Q100 143 69 124Z" fill="#5ef2c2" stroke="#0f8f6a"/>
-    <circle cx="100" cy="140" r="7" fill="#b69cff" stroke="#5b3fb0"/>
+    <path d="M70 116Q100 134 130 116L131 124Q100 143 69 124Z" fill="#ff5fae" stroke="#a81f63"/>
+    <circle cx="100" cy="140" r="7" fill="#ffc933" stroke="#8a5a00"/>
   </g>
 </svg>
