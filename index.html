@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jon Spalding</title>
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--sky:#04141a;--panel:#0a2530;--edge:#175064;--link:#5ef2c2;--star:#b69cff;--g1:#0f8f6a;--g2:#5b3fb0;--text:#ecedf5;--muted:color-mix(in srgb,var(--text) 68%,var(--sky))}
@@ -40,6 +43,10 @@ h3{font-size:1.35rem}
 .jobs li::before{content:"";position:absolute;left:calc(-2rem - 7px);top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--star);box-shadow:0 0 14px 3px color-mix(in srgb,var(--star) 60%,transparent)}
 .jobs time{color:var(--star);font-size:.95rem}
 footer{margin-top:5rem;padding:4rem 0;border-top:1px solid var(--edge);text-align:center}
+.small{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;margin:3rem 1.25rem 0;font-size:.875rem}
+.small a{color:var(--muted)}
+.small a:hover{color:var(--link)}
+.copy{margin:1rem 0 0;font-size:.875rem;color:var(--muted)}
 @media(max-width:44rem){.grid{grid-template-columns:1fr}.wide{grid-column:auto}nav .wrap{justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -66,22 +73,23 @@ footer{margin-top:5rem;padding:4rem 0;border-top:1px solid var(--edge);text-alig
       <a class="card" href="https://github.com/JonathanSpalding/CS-1410"><h3>CS 1410</h3><p>Projects from CS 1410.</p><span>C++</span><em>View on GitHub</em></a>
       <a class="card" href="https://github.com/JonathanSpalding/python_test"><h3>Python experiments</h3><p>A sandbox for trying things in Python.</p><span>Python</span><em>View on GitHub</em></a>
       <a class="card wide" href="https://github.com/JonathanSpalding/JekyllSite"><h3>Jekyll site</h3><p>A website built with Jekyll.</p><span>HTML</span><em>View on GitHub</em></a>
-      <article class="card wide"><h3>Segmented home network</h3><p>A multi-VLAN setup that keeps different kinds of devices apart.</p><span>Networking</span><span>VLANs</span></article>
-      <article class="card"><h3>Home server</h3><p>Self-hosted services on my own hardware.</p><span>Self-hosting</span></article>
-      <article class="card"><h3>PC build</h3><p>A high-end desktop, built part by part.</p><span>RTX 4090</span><span>MSI B850 Tomahawk</span></article>
       <article class="card wide"><h3>This website</h3><p>Hand-built, with a live star map, on GitHub Pages with a custom domain.</p><span>HTML</span><span>CSS</span><span>JavaScript</span></article>
+      <article class="card"><h3>Home lab</h3><p>A segmented network, a self-hosted server and a PC I built myself.</p><span>Networking</span><span>Self-hosting</span></article>
     </div>
   </section>
   <section id="resume">
     <h2>Resume</h2>
     <ul class="jobs">
-      <li><time>[Year] to now</time><h3>[Job title], [Company]</h3><p>[What you do and one result you’re proud of.]</p></li>
-      <li><time>[Year] to [Year]</time><h3>[Job title], [Company]</h3><p>[What you did there.]</p></li>
-      <li><time>[Year]</time><h3>[Degree or certification]</h3><p>[School or issuer]</p></li>
+      <li><time>2025 to now</time><h3>Technical Revenue Enablement Program Manager, GoTo</h3></li>
+      <li><time>2014 to 2025</time><h3>Support, training and solutions roles, GoTo</h3><p>Senior T2 Technical Support, Customer Support Trainer and Solutions Consultant.</p></li>
+      <li><h3>Computer Science coursework, Utah Valley University</h3></li>
     </ul>
   </section>
 </main>
-<footer><a class="btn" href="https://github.com/JonathanSpalding">See my code on GitHub</a></footer>
+<footer><a class="btn" href="https://github.com/JonathanSpalding">See my code on GitHub</a>
+  <p class="small"><a href="/terms/">Conditions of Use</a><a href="/privacy/">Privacy Policy</a><a href="/plex/">Plex requests</a><a href="/goto/">GoTo API tester</a><a href="mailto:hello@jonspalding.com">Contact</a></p>
+  <p class="copy">© 2026 Jon Spalding</p>
+</footer>
 <script>
 const c=document.getElementById('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches,away={x:-999,y:-999};
 let w,h,stars,m=away;

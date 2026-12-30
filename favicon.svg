@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>J constellation</title>
+  <defs>
+    <radialGradient id="a" cx=".85" cy=".1" r=".9"><stop stop-color="#0f8f6a" stop-opacity=".6"/><stop offset="1" stop-color="#0f8f6a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx=".05" cy="1" r=".8"><stop stop-color="#5b3fb0" stop-opacity=".65"/><stop offset="1" stop-color="#5b3fb0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="42" y1="16" x2="15" y2="46"><stop stop-color="#5ef2c2"/><stop offset=".55" stop-color="#5ef2c2"/><stop offset="1" stop-color="#b69cff"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#04141a"/>
+  <rect width="64" height="64" rx="14" fill="url(#a)"/>
+  <rect width="64" height="64" rx="14" fill="url(#b)"/>
+  <path d="M42 15V41L30 52L16 42" fill="none" stroke="url(#l)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#5ef2c2"><circle cx="42" cy="41" r="5.5"/><circle cx="30" cy="52" r="5.5"/></g>
+  <circle cx="16" cy="42" r="6" fill="#b69cff"/>
+  <path d="M42 4Q43.6 13.4 53 15Q43.6 16.6 42 26Q40.4 16.6 31 15Q40.4 13.4 42 4Z" fill="#fff" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
