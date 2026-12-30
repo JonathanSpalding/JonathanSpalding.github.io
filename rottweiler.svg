@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <title>Dancing Rottweiler</title>
+  <style>
+    g{transform-box:view-box}
+    .al{transform-origin:62px 132px;animation:wave .5s ease-in-out infinite alternate}
+    .ar{transform-origin:138px 132px;animation:wave .5s ease-in-out infinite alternate}
+    .ll{transform-origin:76px 190px;animation:kick .5s ease-in-out infinite alternate}
+    .lr{transform-origin:124px 190px;animation:kick .5s ease-in-out infinite alternate-reverse}
+    .head{transform-origin:100px 115px;animation:nod .5s ease-in-out infinite alternate}
+    .tail{transform-origin:140px 180px;animation:wag .2s ease-in-out infinite alternate}
+    .tongue{transform-origin:100px 97px;animation:pant .25s ease-in-out infinite alternate}
+    @keyframes wave{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+    @keyframes kick{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+    @keyframes nod{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+    @keyframes wag{from{transform:rotate(-12deg)}to{transform:rotate(18deg)}}
+    @keyframes pant{from{transform:scaleY(.8)}to{transform:scaleY(1.15)}}
+    @media(prefers-reduced-motion:reduce){g{animation:none!important}}
+  </style>
+  <g stroke="#4a4a58" stroke-width="2.5" stroke-linejoin="round">
+    <g class="tail"><path d="M138 186Q164 184 170 160Q176 156 179 163Q176 194 142 200Z" fill="#1d1d24"/></g>
+    <g class="ll"><path d="M58 178Q54 200 60 220H92L94 184Z" fill="#1d1d24"/><path d="M59 210Q48 220 50 229Q70 236 92 229L92 210Z" fill="#b5652b"/><path d="M64 224v7M77 224v8" fill="none" stroke="#5b2f12"/></g>
+    <g class="lr"><path d="M142 178Q146 200 140 220H108L106 184Z" fill="#1d1d24"/><path d="M141 210Q152 220 150 229Q130 236 108 229L108 210Z" fill="#b5652b"/><path d="M136 224v7M123 224v8" fill="none" stroke="#5b2f12"/></g>
+    <path d="M64 112Q46 150 56 188Q74 208 100 208Q126 208 144 188Q154 150 136 112Z" fill="#1d1d24"/>
+    <path d="M97 132Q76 128 71 142Q78 158 97 154ZM103 132Q124 128 129 142Q122 158 103 154Z" fill="#b5652b" stroke="none"/>
+    <g class="al"><path d="M54 122Q32 128 20 104L36 94Q46 108 70 118L68 142Z" fill="#1d1d24"/><path d="M20 108Q8 96 14 84Q26 76 36 84Q42 92 37 100Z" fill="#b5652b"/><path d="M19 90l5 7M28 86l3 8" fill="none" stroke="#5b2f12"/></g>
+    <g class="ar"><path d="M146 122Q168 128 180 104L164 94Q154 108 130 118L132 142Z" fill="#1d1d24"/><path d="M180 108Q192 96 186 84Q174 76 164 84Q158 92 163 100Z" fill="#b5652b"/><path d="M181 90l-5 7M172 86l-3 8" fill="none" stroke="#5b2f12"/></g>
+    <g class="head">
+      <path d="M100 16Q142 14 146 58Q148 96 124 110Q100 122 76 110Q52 96 54 58Q58 14 100 16Z" fill="#1d1d24"/>
+      <path d="M74 24Q46 18 40 40Q36 64 48 78Q60 74 62 52Z" fill="#121217"/>
+      <path d="M126 24Q154 18 160 40Q164 64 152 78Q140 74 138 52Z" fill="#121217"/>
+      <path d="M58 82Q66 72 82 76Q100 62 118 76Q134 72 142 82Q138 102 122 110Q100 120 78 110Q62 102 58 82Z" fill="#b5652b" stroke="none"/>
+      <ellipse cx="81" cy="43" rx="7" ry="4.5" fill="#b5652b" stroke="none"/><ellipse cx="119" cy="43" rx="7" ry="4.5" fill="#b5652b" stroke="none"/>
+      <g stroke="none"><circle cx="80" cy="58" r="8" fill="#5b2f12"/><circle cx="120" cy="58" r="8" fill="#5b2f12"/><circle cx="80" cy="58" r="5" fill="#000"/><circle cx="120" cy="58" r="5" fill="#000"/><circle cx="83" cy="55" r="2.5" fill="#fff"/><circle cx="123" cy="55" r="2.5" fill="#fff"/></g>
+      <g class="tongue"><path d="M90 96Q88 122 100 123Q112 122 110 96Z" fill="#f27d92" stroke="#a83f55"/><path d="M100 99v14" stroke="#a83f55"/></g>
+      <path d="M76 92Q88 104 100 93Q112 104 124 92" fill="none" stroke="#2b1408" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M100 86v8" stroke="#2b1408" stroke-width="3"/>
+      <path d="M87 74Q100 67 113 74Q112 87 100 88Q88 87 87 74Z" fill="#0b0b0e"/>
+      <ellipse cx="95" cy="75" rx="4" ry="2" fill="#666674" stroke="none"/>
+    </g>
+    <path d="M70 116Q100 134 130 116L131 124Q100 143 69 124Z" fill="#5ef2c2" stroke="#0f8f6a"/>
+    <circle cx="100" cy="140" r="7" fill="#b69cff" stroke="#5b3fb0"/>
+  </g>
+</svg>

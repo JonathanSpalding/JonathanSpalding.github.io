@@ -47,8 +47,12 @@ footer{margin-top:5rem;padding:4rem 0;border-top:1px solid var(--edge);text-alig
 .small a{color:var(--muted)}
 .small a:hover{color:var(--link)}
 .copy{margin:1rem 0 0;font-size:.875rem;color:var(--muted)}
+.dog{position:fixed;z-index:3;left:0;bottom:0;width:9rem;pointer-events:none;animation:stroll 6s ease-in-out 4 alternate both}
+.dog img{display:block;width:100%;transform-origin:bottom;animation:hop .5s ease-in-out infinite alternate}
+@keyframes stroll{to{transform:translateX(calc(100vw - 9rem))}}
+@keyframes hop{from{transform:rotate(-6deg)}50%{transform:translateY(-1.5rem)}to{transform:rotate(6deg)}}
 @media(max-width:44rem){.grid{grid-template-columns:1fr}.wide{grid-column:auto}nav .wrap{justify-content:center}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dog,.dog img{animation:none}.dog{left:calc(50% - 4.5rem)}}
 </style>
 </head>
 <body>
@@ -119,6 +123,18 @@ document.querySelectorAll('.card').forEach(el=>el.onpointermove=e=>{const b=el.g
 const col={},root=document.documentElement;
 function paint(){const s=getComputedStyle(root);col.link=s.getPropertyValue('--link').trim();col.star=s.getPropertyValue('--star').trim()}
 paint();size();draw();
+// Shh: up up down down left right left right B A
+const code='ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft ArrowRight b a';
+let keys=[];
+addEventListener('keydown',e=>{
+  if(e.repeat||!e.key)return;
+  keys=[...keys,e.key.length===1?e.key.toLowerCase():e.key].slice(-10);
+  if(keys.join(' ')!==code||document.querySelector('.dog'))return;
+  const dog=document.createElement('div'),img=new Image();
+  dog.className='dog';img.src='/rottweiler.svg';img.alt='A dancing Rottweiler';
+  dog.append(img);document.body.append(dog);
+  setTimeout(()=>dog.remove(),24000);
+});
 </script>
 </body>
 </html>
