@@ -1,8 +1,8 @@
 /* Shared by the sub-pages. Colours match the home page. */
-:root{color-scheme:dark;--sky:#04141a;--panel:#0a2530;--edge:#175064;--link:#5ef2c2;--star:#b69cff;--bad:#ff9d9d;--text:#ecedf5;--muted:color-mix(in srgb,var(--text) 68%,var(--sky))}
+:root{color-scheme:dark;--sky:#04141a;--panel:#0a2530;--edge:#175064;--link:#5ef2c2;--star:#b69cff;--g1:#0f8f6a;--g2:#5b3fb0;--bad:#ff9d9d;--text:#ecedf5;--muted:color-mix(in srgb,var(--text) 68%,var(--sky))}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 0,#0f8f6a40,transparent 32rem),radial-gradient(ellipse at 0 40rem,#5b3fb038,transparent 32rem),var(--sky);color:var(--text);font:1.05rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 0,color-mix(in srgb,var(--g1) 25%,transparent),transparent 32rem),radial-gradient(ellipse at 0 40rem,color-mix(in srgb,var(--g2) 22%,transparent),transparent 32rem),var(--sky);color:var(--text);font:1.05rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
 h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.15;margin:0}
 h1{font-size:clamp(2.2rem,7vw,3.5rem)}
 h2{font-size:1.5rem;margin-bottom:1rem}

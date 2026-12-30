@@ -1,0 +1,14 @@
+/* Theme colours and the picker, used on every page. Aurora is the default set in each page's own styles. */
+:root[data-theme=nebula]{--sky:#12061c;--panel:#221033;--edge:#4d2a6b;--link:#ff8ad8;--star:#8fb4ff;--g1:#a3247f;--g2:#3a3fb5}
+:root[data-theme=sunset]{--sky:#170a08;--panel:#2a1512;--edge:#663528;--link:#ffb454;--star:#ff8a8a;--g1:#b0481c;--g2:#8a2352}
+:root[data-theme=lunar]{--sky:#060d1f;--panel:#0f1d3a;--edge:#2a4478;--link:#7cc7ff;--star:#ffe08a;--g1:#1f5fae;--g2:#3b3f9c}
+nav a{white-space:nowrap}
+nav .theme{display:flex;align-items:center;gap:.5rem;margin:0;font-size:.95rem;font-weight:400;color:var(--muted)}
+nav .theme select{width:auto;padding:.3rem .4rem;border:1px solid var(--edge);border-radius:.4rem;background:var(--panel);color:var(--text);font:inherit;cursor:pointer}
+nav .theme select:focus-visible{outline:2px solid var(--star);outline-offset:2px}
+@media(max-width:44rem){
+  nav .wrap{gap:.75rem!important}
+  nav a,nav .theme{font-size:.85rem}
+  nav .theme span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  nav .theme select{max-width:5.6rem}
+}
